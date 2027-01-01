@@ -1,4 +1,4 @@
-World Layoffs — MySQL Cleaning & Analysis
+## World Layoffs — MySQL Cleaning & Analysis
 
 End-to-end MySQL project cleaning global layoff records (world_layoffs.layoffs, March 2020 – early 2023) and analyzing layoff trends.
 
